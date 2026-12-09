@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#121714">
+  <title>شیرگاه | در امتداد طبیعت</title>
+  <meta name="description" content="روایتی از سکونت در شیرگاه؛ ترکیب سفید و ذغالی، تراس‌های پلکانی و چشم‌انداز سبز. تماشای طرح‌های ۵، ۷ و ۹ طبقه از دید انسان و پرنده.">
+  <meta property="og:title" content="شیرگاه | در امتداد طبیعت"><meta property="og:description" content="سه ارتفاع، یک زبان معماری."><meta property="og:image" content="assets/images/09-human.webp">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/09-human.webp" as="image">
+  <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+  <header class="header wrap">
+    <a class="brand" href="#" aria-label="شیرگاه، ابتدای صفحه"><img src="assets/mark.svg" width="28" height="32" alt=""><span>شیرگاه</span></a>
+    <nav aria-label="منوی اصلی"><a href="#idea">ایدهٔ پروژه</a><a href="#collection">تماشای طرح‌ها <span aria-hidden="true">↙</span></a></nav>
+    <span class="location">مازندران، ایران</span>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="project-type">مجموعهٔ مسکونی شیرگاه</p>
+        <h1 id="hero-title">سکونت،<br>در امتدادِ<br>طبیعت.</h1>
+        <p class="hero-description">میانِ آرامش جنگل و ریتم معماری؛<br>روایتی از نور، تراس و فضای زندگی.</p>
+        <a class="text-link" href="#collection"><span>کاوش در طرح‌ها</span><span class="circle-arrow" aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-figure">
+        <button class="photo-button hero-photo" data-full="assets/images/09-human.webp" data-caption="ساختمان ۹ طبقه · دید انسان" aria-label="بزرگ‌نمایی نمای انسانی ساختمان ۹ طبقه">
+          <img src="assets/images/09-human.webp" width="1484" height="1060" alt="نمای کامل ساختمان ۹ طبقه با تراس‌های پلکانی سفید و ذغالی، در میان جنگل و مه شیرگاه" fetchpriority="high">
+          <span class="photo-expand" aria-hidden="true">↗</span>
+        </button>
+        <figcaption><span>۹ طبقه، از نگاه عابر</span><span lang="en" dir="ltr">Shirgah residences</span></figcaption>
+      </figure>
+    </section>
+    <section class="idea wrap" id="idea" aria-labelledby="idea-title">
+      <div class="idea-heading"><span class="small-label">زبانِ معماری</span><h2 id="idea-title">سفید و ذغالی.<br>سبز، در میان‌شان.</h2></div>
+      <div class="idea-copy"><p>پیش‌آمدگی‌ها و عقب‌نشستگی‌های نما، تراس را به بخشی از زندگی روزمره تبدیل می‌کنند. لبه‌های روشن در کنار سطوح تیره، به حجم عمق می‌دهند و فضای سبز، میان این دو امتداد می‌یابد.</p><p class="quiet">یک ایده در سه ارتفاع؛ با حفظ ریتم تراس‌ها و پیوستگی فرم.</p></div>
+    </section>
+    <section class="collection" id="collection" aria-labelledby="collection-title">
+      <div class="wrap">
+        <div class="collection-heading"><div><span class="small-label">انتخابِ ارتفاع</span><h2 id="collection-title">سه ارتفاع،<br>یک نگاه.</h2></div><p>طرح را انتخاب کن؛<br>از نزدیک ببین و از بالا کشف کن.</p></div>
+        <div class="selector-row">
+          <div class="height-tabs" role="tablist" aria-label="ارتفاع ساختمان">
+            <button type="button" role="tab" id="tab-5" aria-controls="building-views" aria-selected="false" tabindex="-1" data-height="5"><span class="height-number">۵</span><span>طبقه</span></button>
+            <button type="button" role="tab" id="tab-7" aria-controls="building-views" aria-selected="true" tabindex="0" data-height="7"><span class="height-number">۷</span><span>طبقه</span></button>
+            <button type="button" role="tab" id="tab-9" aria-controls="building-views" aria-selected="false" tabindex="-1" data-height="9"><span class="height-number">۹</span><span>طبقه</span></button>
+          </div>
+          <p class="selection-note" id="selection-note" aria-live="polite">ساختمان ۷ طبقه</p>
+        </div>
+        <div class="views" id="building-views" role="tabpanel" aria-labelledby="tab-7">
+          <figure class="view human-view"><button class="photo-button" id="human-button" data-full="assets/images/07-human.webp" data-caption="ساختمان ۷ طبقه · دید انسان" aria-label="بزرگ‌نمایی دید انسان"><img id="human-image" src="assets/images/07-human.webp" width="1484" height="1060" alt="ساختمان ۷ طبقه از دید انسان، با نور طبیعی و محوطهٔ سبز" loading="lazy"><span class="photo-expand" aria-hidden="true">↗</span></button><figcaption><div><h3>از نگاه عابر</h3><span>مقیاس زندگی، نور و جزئیات نما</span></div><span class="view-mark" aria-hidden="true">↗</span></figcaption></figure>
+          <figure class="view bird-view"><button class="photo-button" id="bird-button" data-full="assets/images/07-bird.webp" data-caption="ساختمان ۷ طبقه · دید پرنده" aria-label="بزرگ‌نمایی دید پرنده"><img id="bird-image" src="assets/images/07-bird.webp" width="1484" height="1060" alt="ساختمان ۷ طبقه از دید پرنده، با نمایش بام و عقب‌نشستگی‌های حجم" loading="lazy"><span class="photo-expand" aria-hidden="true">↗</span></button><figcaption><div><h3>از نگاه پرنده</h3><span>فرمِ کامل و ریتمِ عقب‌نشستگی‌ها</span></div><span class="view-mark" aria-hidden="true">↗</span></figcaption></figure>
+        </div>
+        <p class="gallery-hint">برای تماشای جزئیات، روی تصویر بزن.</p>
+      </div>
+    </section>
+    <section class="closing wrap"><p>جایی برای مکث.<br>رو به سبزی، رو به زندگی.</p><a class="text-link" href="#main"><span>بازگشت به آغاز</span><span class="circle-arrow" aria-hidden="true">↑</span></a></section>
+  </main>
+  <footer class="footer wrap"><span class="footer-brand">شیرگاه</span><p>تصاویر، تجسم معماری پروژه‌اند.</p><span lang="en" dir="ltr">Architecture in nature</span></footer>
+  <dialog class="lightbox" aria-labelledby="lightbox-caption"><div class="lightbox-toolbar"><p id="lightbox-caption"></p><button class="close-lightbox" type="button" aria-label="بستن تصویر">بستن <span aria-hidden="true">×</span></button></div><img id="lightbox-image" alt=""><a id="download-image" download>ذخیرهٔ تصویر ↓</a></dialog>
+</body>
+</html>
+
